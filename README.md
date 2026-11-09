@@ -367,3 +367,7 @@ Kontaktformular, Terminbuchung, Kontaktseite, eigene Schrift – was dafür
 geplant ist und wie Claude es angehen soll, steht in **`CLAUDE.md`,
 Abschnitt 8**. Bitte immer als eigenen Schritt angehen und vorher die
 Datenschutzerklärung mitdenken.
+
+Für die **Terminbuchung mit Calendly** gibt es eine eigene Anleitung:
+**`Calendly.md`** – Konto einrichten, Knopf verlinken, Datenschutztext,
+Checkliste.

@@ -123,6 +123,7 @@ Identisch mit `src/inhalte/allgemein.js` – Änderungen immer DORT machen.
 webseite-starter/
 ├── README.md              Schritt-für-Schritt-Anleitung
 ├── CLAUDE.md              diese Datei
+├── Calendly.md            Anleitung Terminbuchung (Bilder in docs/calendly/)
 ├── index.html             HTML-Hülle (Titel, Favicon) – selten anfassen
 ├── vite.config.js         Werkzeug-Einstellungen – nicht anfassen
 ├── package.json           Abhängigkeiten und Befehle – nicht anfassen
@@ -161,8 +162,10 @@ eigener Schritt mit Rückfrage zu den Abhängigkeiten:
   Versand über Resend, API-Schlüssel als Cloudflare-Umgebungsvariable) +
   `src/bausteine/KontaktFormular.vue`. Danach Datenschutzerklärung ergänzen
   (Markierung `[SPÄTER]` in `src/seiten/DatenschutzSeite.vue`).
-- **Terminbuchung:** `src/bausteine/KalenderEinbettung.vue` für Calendly oder
-  cal.com – nur nach Klick laden (Zwei-Klick-Lösung), Datenschutz ergänzen.
+- **Terminbuchung:** nur als **Link** auf die Calendly-Seite (Feld
+  `kalender` in `src/inhalte/allgemein.js`, Knopf in `AngebotKarte.vue`),
+  **kein Embed, kein Calendly-Code** auf der Seite. Einrichtung, Datenschutz-
+  text und Checkliste stehen in `Calendly.md`.
 - **Kontaktseite:** `src/seiten/KontaktSeite.vue` mit Route `/kontakt` und
   Menüpunkt, fasst Formular und Kalender zusammen.
 - **Eigene Schriftart:** woff2-Dateien in `public/schriften/`, `@font-face` in

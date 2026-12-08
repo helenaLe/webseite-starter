@@ -105,3 +105,4 @@ Gut zu wissen
     Dann lässt sich ein einzelner Schritt leichter zurücknehmen.
   - Steht im Terminal "nothing to commit", gibt es nichts Neues zu
     speichern. Das ist kein Fehler.
+

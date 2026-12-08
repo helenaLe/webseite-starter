@@ -1,0 +1,305 @@
+Beispiel-Prompts für Claude
+===========================
+
+Ein Prompt ist die Nachricht, die du Claude schreibst. Hier findest du
+fertige Vorlagen, mit denen du deine Webseite Schritt für Schritt
+aufsetzt. Die Reihenfolge passt zu Schritt 4 in der README.md.
+
+So benutzt du die Vorlagen:
+
+  1. Vorlage kopieren und in den Claude-Chat einfügen.
+  2. Alles in [eckigen Klammern] durch deine Angaben ersetzen.
+     Weißt du etwas noch nicht, schreib "weiß ich noch nicht" hinein.
+     Dann fragt Claude nach.
+  3. Abschicken, Claudes Fragen beantworten, im Browser prüfen.
+
+Auf claude.ai (im Browser, ohne Claude Code) fügst du am Anfang des
+Gesprächs zusätzlich den kompletten Inhalt von CLAUDE.md ein und danach
+die Datei, um die es geht. Siehe README.md, Schritt 5, Weg B.
+
+
+Warum Claude bei diesen Prompts nachfragt
+-----------------------------------------
+
+Claude will helfen und füllt Lücken deshalb gern mit eigenen Annahmen.
+Das klingt dann gut, stimmt aber nicht: ein erfundener Preis, eine
+ausgedachte Ausbildung, ein Ton, der nicht deiner ist. Drei Sätze
+verhindern das, und sie stecken in jeder Vorlage:
+
+  - "Stell mir zuerst deine Fragen."
+    Claude fragt, bevor es etwas ändert.
+  - "Erfinde nichts."
+    Fehlt eine Angabe, bleibt die Stelle offen, statt dass Claude rät.
+  - "Ändere erst etwas, wenn ich deine Fragen beantwortet habe."
+    Es gibt keine halbfertige Änderung, die du wieder aufräumen musst.
+
+Wenn du eigene Prompts schreibst, häng diesen Baustein ans Ende:
+
+    Bevor du etwas änderst: Stell mir alle Fragen, die du brauchst, um
+    das genau so umzusetzen, wie ich es meine. Erfinde nichts und
+    triff keine Annahmen über mich, meine Angebote oder meine Preise.
+    Ändere erst etwas, wenn ich deine Fragen beantwortet habe.
+
+
+0. Zu Beginn jedes Gesprächs
+----------------------------
+
+Einmal am Anfang abschicken. Danach gilt die Abmachung für das ganze
+Gespräch, auch wenn du später kurze Nachrichten schreibst.
+
+    Ich baue mit dir meine Webseite auf und kann nicht programmieren.
+    Lies bitte zuerst CLAUDE.md und halte dich an die Regeln dort.
+
+    Für dieses ganze Gespräch gilt außerdem:
+    - Wenn dir eine Angabe fehlt oder mein Wunsch auf mehrere Arten
+      verstanden werden kann, fragst du nach, bevor du etwas änderst.
+    - Du erfindest nichts über mich, meine Angebote, meine Preise oder
+      meine Ausbildung. Fehlt etwas, fragst du.
+    - Wenn du etwas annehmen musst, sagst du mir vorher, was du
+      annimmst, und wartest auf mein Okay.
+    - Du machst eine Änderung pro Antwort und sagst mir danach, wo ich
+      sie im Browser sehe.
+
+    Sag mir jetzt kurz in deinen Worten, was du über meine Webseite
+    schon weißt und welche Angaben in CLAUDE.md noch fehlen.
+
+
+1. Steckbrief ausfüllen (CLAUDE.md)
+-----------------------------------
+
+Der Steckbrief ist die Grundlage für alles Weitere. Lass dich von
+Claude befragen, statt die Datei allein auszufüllen.
+
+    Ich möchte den Steckbrief in CLAUDE.md ausfüllen, Abschnitte 1
+    und 2 (Über mich, Zielgruppe und Tonalität). Dort stehen noch die
+    Beispielangaben von "Mira Beispiel".
+
+    Befrage mich dazu. Stell mir die Fragen einzeln, eine nach der
+    anderen, und warte jeweils auf meine Antwort. Wenn eine Antwort zu
+    ungenau ist, um daraus einen guten Eintrag zu machen, frag nach.
+
+    Trag erst etwas ein, wenn alle Fragen beantwortet sind, und zeig
+    mir vorher den fertigen Text zur Freigabe. Übernimm meine Worte
+    und schmücke nichts aus.
+
+
+2. Name und Kontaktdaten
+------------------------
+
+    Trag meine Kontaktdaten in src/inhalte/allgemein.js ein:
+
+    Name: [...]
+    Beruf: [...]
+    Anschrift: [...]
+    E-Mail: [...]
+    Telefon: [...]
+    Instagram: [Adresse oder "habe ich nicht"]
+
+    Sieh dir zuerst an, welche Felder es in der Datei gibt. Fehlt dir
+    für ein Feld eine Angabe, frag mich danach und lass es nicht leer
+    oder mit einem Beispielwert stehen. Übernimm meine Angaben
+    buchstabengenau.
+
+    Gleiche danach Abschnitt 5 in CLAUDE.md an und sag mir, wo auf
+    der Seite ich die Angaben sehe.
+
+
+3. Angebote
+-----------
+
+    Ersetze die Beispiel-Angebote in src/inhalte/angebote.js durch
+    meine eigenen:
+
+    Angebot 1: [Titel], [Dauer], [Preis]
+    Worum es geht: [zwei, drei Sätze in deinen eigenen Worten]
+
+    Angebot 2: [Titel], [Dauer], [Preis]
+    Worum es geht: [...]
+
+    Stell mir zuerst deine Fragen: zu allem, was dir für die
+    Beschreibungstexte fehlt, und zu allem, was unklar ist (zum
+    Beispiel ob der Preis pro Sitzung oder für das ganze Paket gilt).
+    Titel, Dauer und Preise übernimmst du genau so, wie ich sie
+    geschrieben habe. Erfinde keine Leistungen, die ich nicht genannt
+    habe.
+
+    Schreib die Texte im Ton aus CLAUDE.md und zeig sie mir zur
+    Freigabe, bevor du die Datei änderst. Gleiche danach die Tabelle
+    in CLAUDE.md, Abschnitt 4, an.
+
+
+4. Texte der Startseite
+-----------------------
+
+    Schreib mit mir die Texte für die Startseite
+    (src/inhalte/startseite.js): die Begrüßung und "Über mich".
+
+    Das ist mir wichtig: [Stichpunkte, zum Beispiel: wem ich helfe,
+    wie ich arbeite, was mich zu diesem Beruf gebracht hat]
+
+    Bevor du schreibst: Lies CLAUDE.md und frag mich alles, was du
+    über mich wissen musst, damit der Text stimmt. Stell die Fragen
+    einzeln. Erfinde keine Ausbildungen, Jahreszahlen, Erfahrungen
+    oder Geschichten aus meinem Leben.
+
+    Zeig mir dann zwei Fassungen der Begrüßung zur Auswahl. Ändere
+    die Datei erst, wenn ich eine ausgesucht habe.
+
+
+5. Farben
+---------
+
+    Ich möchte die Farben meiner Webseite ändern.
+
+    So soll die Seite wirken: [zum Beispiel: warm und erdig / frisch
+    und hell / ruhig und edel]
+    Farben, die ich mag: [Farbnamen oder Hex-Werte, oder "weiß ich
+    noch nicht"]
+    Farben, die ich nicht will: [...]
+
+    Frag nach, wenn dir meine Beschreibung nicht reicht, um eine
+    Farbpalette vorzuschlagen. Schlag mir dann zwei Paletten vor und
+    beschreib jede in einem Satz. Achte darauf, dass Text auf jeder
+    Hintergrundfarbe gut lesbar bleibt, und sag mir, falls eine meiner
+    Wunschfarben dafür zu hell oder zu dunkel ist.
+
+    Ändere src/styles/farben.css erst, wenn ich mich entschieden habe.
+    Gleiche danach die Tabelle in CLAUDE.md, Abschnitt 3, an.
+
+
+6. Foto einbauen
+----------------
+
+Leg die Bilddatei vorher selbst in den Ordner public/bilder/.
+
+    Ich habe mein Foto in public/bilder/ gelegt. Die Datei heißt
+    [portrait.jpg].
+
+    Bau es auf der Startseite anstelle des Platzhalter-Bildes ein.
+    Prüf zuerst, ob die Datei wirklich dort liegt und genau so heißt.
+    Wenn nicht, sag mir Bescheid, statt einen Namen zu raten.
+
+    Frag mich, was auf dem Foto zu sehen ist, damit du den
+    Beschreibungstext (alt-Text) richtig formulieren kannst. Sag mir
+    auch, falls die Datei so groß ist, dass die Seite langsam lädt.
+
+
+7. Impressum und Datenschutz
+----------------------------
+
+Die Texte kommen aus einem Generator (siehe README.md, Schritt 4),
+nicht von Claude. Claude setzt sie nur ein.
+
+    Ich habe mein Impressum mit einem Generator erstellt. Hier ist
+    der Text:
+
+    [Text aus dem Generator einfügen]
+
+    Füg ihn in src/seiten/ImpressumSeite.vue in die vorbereiteten
+    Abschnitte ein. Übernimm den Text wörtlich: nichts umformulieren,
+    nichts kürzen, nichts ergänzen.
+
+    Wenn ein Abschnitt der Seite in meinem Text nicht vorkommt oder
+    ein Teil meines Textes nirgends hinpasst, frag mich, statt selbst
+    etwas zu schreiben. Sag mir am Ende, welche Platzhalter auf der
+    Seite noch offen sind.
+
+Für die Datenschutzerklärung nimmst du dieselbe Vorlage und ersetzt
+"Impressum" durch "Datenschutzerklärung" und den Dateinamen durch
+src/seiten/DatenschutzSeite.vue.
+
+
+8. Kontrolle vor dem Veröffentlichen
+------------------------------------
+
+    Prüf bitte die ganze Webseite, bevor ich sie veröffentliche.
+    Ändere dabei noch nichts, ich möchte zuerst nur eine Liste:
+
+    1. Wo steht noch ein [PLATZHALTER: ...] oder eine Angabe von
+       "Mira Beispiel"?
+    2. Wo widersprechen sich Angaben, zum Beispiel ein Preis in
+       angebote.js und in CLAUDE.md?
+    3. Wo steht ein Wort oder eine Formulierung, die laut CLAUDE.md
+       verboten ist, oder etwas, das wie ein Heilversprechen klingt?
+    4. Welche Bilder haben keinen Beschreibungstext?
+
+    Nenn zu jedem Punkt die Datei und frag mich, was dort stehen
+    soll. Fülle nichts selbst aus.
+
+
+9. Später: etwas ändern oder erweitern
+--------------------------------------
+
+Neue Seite:
+
+    Ich möchte eine neue Seite "[Über mich]" mit einem Menüpunkt.
+    Darauf soll stehen: [Stichpunkte]
+
+    Bevor du anfängst, frag mich: wo der Menüpunkt stehen soll,
+    woher die Texte kommen und ob sich dadurch auf der Startseite
+    etwas ändern soll. Frag auch alles andere, was dir unklar ist.
+    Beschreib mir dann in drei, vier Sätzen, was du vorhast, und
+    fang erst an, wenn ich zugestimmt habe.
+
+Etwas am Aussehen ändern:
+
+    Auf der Seite [Angebote] gefällt mir [...] nicht. Ich hätte gern
+    [...].
+
+    Wenn du nicht sicher bist, welche Stelle ich meine oder wie es
+    aussehen soll, frag nach. Gibt es mehrere Möglichkeiten, beschreib
+    sie mir kurz in Alltagssprache und lass mich wählen.
+
+Einen Text überarbeiten:
+
+    Der Text [wo genau: Seite und Abschnitt] klingt mir zu [werblich
+    / steif / lang]. Überarbeite ihn im Ton aus CLAUDE.md.
+
+    Der Inhalt bleibt gleich: keine neuen Aussagen, keine neuen
+    Versprechen. Wenn du meinst, dass inhaltlich etwas fehlt, frag
+    mich, statt es dazuzuschreiben. Zeig mir alten und neuen Text
+    nebeneinander, bevor du die Datei änderst.
+
+Terminbuchung (Calendly):
+
+    Ich möchte bei meinen Angeboten einen Knopf zur Terminbuchung.
+    Mein Calendly-Link ist: [...]
+
+    Lies zuerst Calendly.md und CLAUDE.md, Abschnitt 8. Frag mich,
+    bei welchen Angeboten der Knopf erscheinen soll und was darauf
+    stehen soll. Sag mir, was ich danach in der Datenschutzerklärung
+    ergänzen muss, aber schreib den Rechtstext nicht selbst.
+
+
+10. Wenn etwas nicht klappt
+---------------------------
+
+Fehlermeldung:
+
+    Ich bekomme diese Fehlermeldung:
+
+    [Meldung vollständig einfügen]
+
+    Davor habe ich Folgendes gemacht: [...]
+
+    Erklär mir in einfachen Worten, was los ist. Wenn du mehr wissen
+    musst, um die Ursache sicher zu finden, frag mich und sag mir
+    genau, wo ich nachsehen soll. Wenn du die Ursache nicht sicher
+    kennst, sag das dazu. Ändere nur das, was nötig ist, um den
+    Fehler zu beheben.
+
+Es sieht anders aus als erwartet:
+
+    Auf der Seite [...] sehe ich [...]. Erwartet hatte ich [...].
+    Ich schaue am [Handy / Laptop].
+
+    Frag nach, wenn du nicht sicher bist, welche Stelle ich meine.
+    Sag mir, woran es liegt, bevor du etwas änderst.
+
+Änderung zurücknehmen:
+
+    Die letzte Änderung gefällt mir nicht. Mach sie rückgängig.
+
+    Sag mir vorher, welche Dateien du dafür zurücksetzt, damit nichts
+    verloren geht, was ich behalten möchte. Wenn du nicht sicher
+    bist, welche Änderung ich meine, frag nach.

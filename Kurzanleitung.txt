@@ -1,0 +1,107 @@
+Kurzanleitung: Seite lokal ansehen und Änderungen speichern
+===========================================================
+
+Die ausführliche Fassung steht in der README.md (Schritte 3 und 6).
+Dies ist der Spickzettel für jeden Tag.
+
+
+1. Die Seite auf deinem Rechner starten (localhost)
+---------------------------------------------------
+
+"Localhost" heißt: Die Webseite läuft nur auf deinem Rechner. Du siehst
+sie im Browser, sonst niemand. So probierst du Änderungen aus, bevor
+sie ins Internet gehen.
+
+  1. VS Code öffnen und deinen Webseiten-Ordner öffnen
+     (Datei -> Ordner öffnen).
+
+  2. Terminal öffnen: Menü Terminal -> Neues Terminal.
+
+  3. Nur beim allerersten Mal (und wenn Claude neue Werkzeuge
+     hinzugefügt hat) eintippen und Enter drücken:
+
+         npm install
+
+  4. Seite starten:
+
+         npm run dev
+
+  5. Im Browser öffnen:
+
+         http://localhost:5173
+
+     Das Terminal zeigt die Adresse an. Steht dort eine andere Zahl,
+     zum Beispiel 5174, nimm die.
+
+  6. Terminal offen lassen. Jede gespeicherte Änderung (Strg + S,
+     Mac: Cmd + S) erscheint sofort im Browser.
+
+  7. Beenden: ins Terminal klicken und Strg + C drücken.
+
+Wenn es hakt:
+
+  - Die Seite lädt nicht: Läuft "npm run dev" noch? Sonst neu starten.
+  - Die Änderung ist nicht zu sehen: Datei gespeichert? Dann im
+    Browser Strg + Umschalt + R drücken.
+  - Rote Meldung im Terminal: Meldung kopieren und Claude zeigen.
+
+
+2. Änderungen speichern und hochladen (Commit)
+----------------------------------------------
+
+Ein "Commit" ist ein Speicherstand mit einer kurzen Notiz. Mit "Push"
+schickst du ihn zu GitHub. Ist Cloudflare eingerichtet (README.md,
+Schritt 7), geht die Seite danach automatisch online. Das dauert ein
+bis zwei Minuten.
+
+Vorher immer im Browser unter localhost prüfen, ob alles stimmt.
+
+Weg 1: im Terminal
+
+Läuft dort gerade "npm run dev", öffne ein zweites Terminal über das
+Pluszeichen oben rechts im Terminal-Bereich. Dann nacheinander:
+
+    git add -A
+    git commit -m "Angebote und Preise aktualisiert"
+    git push
+
+  - git add -A    merkt alle geänderten Dateien vor
+  - git commit    legt den Speicherstand an. In den Anführungszeichen
+                  steht deine Notiz: kurz, was du geändert hast.
+  - git push      lädt den Speicherstand zu GitHub hoch
+
+Weg 2: in VS Code mit der Maus
+
+  1. Links auf das Symbol "Quellcodeverwaltung" klicken (drei
+     verbundene Punkte).
+  2. Oben ins Textfeld eine kurze Notiz schreiben, zum Beispiel
+     "Texte angepasst".
+  3. Auf "Commit" klicken. Fragt VS Code, ob alle Änderungen
+     aufgenommen werden sollen: Ja.
+  4. Auf "Änderungen synchronisieren" (Sync Changes) klicken.
+
+Weg 3: Claude bitten (nur mit Claude Code)
+
+    Speichere meine Änderungen als Commit und lade sie hoch. Sag mir
+    vorher, welche Dateien betroffen sind.
+
+Beim ersten Mal
+
+Git fragt eventuell, wer du bist. Einmal eintippen, mit deinen Angaben:
+
+    git config --global user.name "Dein Name"
+    git config --global user.email "deine@mail.de"
+
+Beim ersten "git push" öffnet sich ein Fenster zur Anmeldung bei
+GitHub. Dort mit deinem GitHub-Konto anmelden.
+
+Gut zu wissen
+
+  - Ansehen, was sich geändert hat, bevor du speicherst:
+
+        git status
+
+  - Lieber oft und in kleinen Schritten speichern als selten und viel.
+    Dann lässt sich ein einzelner Schritt leichter zurücknehmen.
+  - Steht im Terminal "nothing to commit", gibt es nichts Neues zu
+    speichern. Das ist kein Fehler.

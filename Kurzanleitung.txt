@@ -106,3 +106,24 @@ Gut zu wissen
   - Steht im Terminal "nothing to commit", gibt es nichts Neues zu
     speichern. Das ist kein Fehler.
 
+
+3. Einen Entwurf verschicken
+----------------------------
+
+Du möchtest jemandem deinen Stand zeigen, bevor die Seite online ist?
+
+  1. Im Terminal eintippen und Enter drücken:
+
+         npm run entwurf
+
+  2. Im Projektordner liegt jetzt die Datei "entwurf.html". In ihr
+     steckt die ganze Webseite mit allen Texten, Farben und Bildern.
+
+  3. Datei verschicken, z. B. in Telegram über die Büroklammer und
+     dann "Datei". In VS Code findest du sie links in der Dateiliste:
+     Rechtsklick auf "entwurf.html", dann "Reveal in File Explorer"
+     (Mac: "Reveal in Finder").
+
+Wer die Datei bekommt, öffnet sie am Rechner mit einem Doppelklick im
+Browser. Nach weiteren Änderungen den Befehl einfach noch einmal
+ausführen.

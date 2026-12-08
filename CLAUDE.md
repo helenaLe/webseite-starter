@@ -127,6 +127,8 @@ webseite-starter/
 ├── index.html             HTML-Hülle (Titel, Favicon) – selten anfassen
 ├── vite.config.js         Werkzeug-Einstellungen – nicht anfassen
 ├── package.json           Abhängigkeiten und Befehle – nicht anfassen
+├── werkzeuge/
+│   └── entwurf.js         baut entwurf.html (`npm run entwurf`) – nicht anfassen
 ├── public/
 │   ├── _redirects         sorgt dafür, dass /angebote usw. auf Cloudflare funktioniert
 │   ├── favicon.svg        kleines Symbol im Browser-Tab

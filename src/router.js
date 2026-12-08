@@ -2,7 +2,7 @@
 // Neue Seite anlegen = 1. Datei in src/seiten/ erstellen,
 //                      2. hier einen Eintrag ergänzen,
 //                      3. Link in src/bausteine/Kopfzeile.vue setzen.
-import { createRouter, createWebHistory } from 'vue-router'
+import { createRouter, createWebHashHistory, createWebHistory } from 'vue-router'
 import { allgemein } from './inhalte/allgemein.js'
 
 import StartSeite from './seiten/StartSeite.vue'
@@ -23,7 +23,9 @@ const routen = [
 export const router = createRouter({
   // „Schöne“ Adressen ohne #, z. B. deine-domain.de/angebote.
   // Damit das auf Cloudflare Pages funktioniert, gibt es public/_redirects.
-  history: createWebHistory(),
+  // Ausnahme: Für „npm run entwurf“ (eine einzelne Datei zum Verschicken)
+  // stehen die Adressen hinter einem #, weil es dort keinen Webserver gibt.
+  history: import.meta.env.MODE === 'entwurf' ? createWebHashHistory() : createWebHistory(),
   routes: routen,
 
   // Beim Seitenwechsel immer oben anfangen.

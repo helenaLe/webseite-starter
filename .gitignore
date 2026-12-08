@@ -4,6 +4,9 @@ node_modules
 # Fertig gebaute Seite (wird mit `npm run build` neu erzeugt)
 dist
 
+# Entwurf zum Verschicken (wird mit `npm run entwurf` neu erzeugt)
+entwurf.html
+
 # Betriebssystem-Dateien
 .DS_Store
 

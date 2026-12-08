@@ -166,6 +166,23 @@ git config --global user.name "Dein Name"
 git config --global user.email "deine@mail.de"
 ```
 
+### Entwurf verschicken
+
+Du möchtest jemandem deinen Stand zeigen, bevor die Seite online ist? Tippe
+ins Terminal:
+
+```
+npm run entwurf
+```
+
+Danach liegt im Projektordner die Datei `entwurf.html`. In ihr steckt die
+ganze Webseite mit allen Texten, Farben und Bildern. Schicke sie als Datei,
+z. B. per Telegram (Büroklammer → *Datei*) oder E-Mail. Wer sie bekommt,
+öffnet sie am Rechner mit einem Doppelklick im Browser.
+
+Die Datei ist eine Momentaufnahme. Nach weiteren Änderungen den Befehl
+einfach noch einmal ausführen.
+
 ## 7. Veröffentlichen auf Cloudflare Pages
 
 Einmalig einrichten, danach geht jeder `git push` automatisch online:
